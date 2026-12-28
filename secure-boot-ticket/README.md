@@ -1,7 +1,9 @@
 # Secure Boot Black Screen After Certificate Mismatch
 
 **Type:** Troubleshooting ticket (real issue on my own PC)
+
 **Tools:** MSI BIOS, PowerShell, System Information, Microsoft Secure Boot Recovery
+
 **Environment:** Windows 11 desktop, UEFI
 
 ## Overview
