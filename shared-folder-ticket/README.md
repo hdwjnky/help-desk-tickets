@@ -63,7 +63,7 @@ Windows builds a user's group list at sign-in, so her session did not include th
 Her session still listed only HR-Staff, even though Active Directory showed both groups. Windows most likely signed her in with cached information. I restarted CLIENT01, and both groups appeared.
 
 ```powershell
-whoami /groups | findstr Staff
+whoami /groups
 ```
 
 ![Command output showing HR-Staff and Sales-Staff](screenshots/maria-groups-after.png)
